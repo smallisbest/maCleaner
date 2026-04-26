@@ -85,7 +85,7 @@ const I18N = {
     "faq.q2": "Will it keep asking me for folder permission?",
     "faq.a2": "No — once you grant Full Disk Access in System Settings, the decision persists because the app carries a stable code-sign identifier.",
     "faq.q4": "What's the difference from CleanMyMac, etc.?",
-    "faq.a4": "maCleaner is intentionally minimal: no ads, no subscriptions, no telemetry. A single binary, a single settings screen, a single source tree you can read in an afternoon.",
+    "faq.a4": "maCleaner is intentionally minimal: no ads, no subscriptions, no telemetry. A single binary, a single settings screen.",
 
   },
 
@@ -173,7 +173,7 @@ const I18N = {
     "faq.q2": "매번 폴더 권한을 묻지 않나요?",
     "faq.a2": "아니오 — 한 번 시스템 설정에서 전체 디스크 접근 권한을 허용하면 고정 코드 서명 ID 덕분에 그 결정이 유지됩니다.",
     "faq.q4": "CleanMyMac 같은 것과 무엇이 다른가요?",
-    "faq.a4": "maCleaner 는 의도적으로 최소한입니다: 광고 없음, 구독 없음, 수집 없음. 단일 바이너리, 단일 설정 화면, 하루면 다 읽을 수 있는 단일 소스 트리.",
+    "faq.a4": "maCleaner 는 의도적으로 최소한입니다: 광고 없음, 구독 없음, 수집 없음. 단일 바이너리, 단일 설정 화면.",
 
   }
 };
